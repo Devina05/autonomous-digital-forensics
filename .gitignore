@@ -1,6 +1,27 @@
+
+# Python
 venv/
+.venv/
 __pycache__/
 *.pyc
+
+# Environment files and secrets
 .env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+frontend/node_modules/
+
+# Build files
+dist/
+build/
+
+# IDE and editor
 .idea/
 .vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
